@@ -5,8 +5,8 @@ go 1.27.0
 toolchain go1.27.3
 
 require (
-	filippo.io/age v1.3.2
-	golang.org/x/text v0.43.0
+	filippo.io/age v1.4.0
+	golang.org/x/text v0.44.0
 )
 
 require (
